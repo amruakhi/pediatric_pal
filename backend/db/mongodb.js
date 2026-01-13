@@ -7,7 +7,6 @@ if (!mongoURI) {
     console.error('MONGO_URI not set in .env file');
     process.exit(1);
 }
-
 mongoose.connect(mongoURI, {
     useNewUrlParser: true,
     useUnifiedTopology: true,
